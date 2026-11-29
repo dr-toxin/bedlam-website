@@ -1,18 +1,7 @@
 {
- "updated": "2026-11-22T04:49:57-06:00",
+ "updated": "2026-11-29T03:56:57-06:00",
  "timezone": "America/Chicago",
  "shows": [
-  {
-   "start": "2026-11-28T18:00:00-06:00",
-   "allDay": false,
-   "venue": "Bennie's Pizza Pub",
-   "city": "Belleville, IL",
-   "address": "113 E Main St, Belleville, IL 62220",
-   "website": "",
-   "lineup": "Duo",
-   "url": "",
-   "title": "Bedlam Duo at Bennie"
-  },
   {
    "start": "2026-12-03T18:00:00-06:00",
    "allDay": false,
