@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T03:56:57-06:00",
+ "updated": "2026-11-30T17:34:09-06:00",
  "timezone": "America/Chicago",
  "shows": [
   {
@@ -45,6 +45,17 @@
    "lineup": "Full band",
    "url": "",
    "title": "Bedlam (full band) at Defiance Ridge"
+  },
+  {
+   "start": "2027-02-26T00:00:00-06:00",
+   "allDay": true,
+   "venue": "Highway 61 Roadhouse — Birthday Show",
+   "city": "Webster Grove, MO",
+   "address": "34 S Old Orchard Ave, Webster Grove, MO 63119",
+   "website": "",
+   "lineup": "Full band",
+   "url": "",
+   "title": "Bedlam Full Band at Highway 61 Roadhouse — Birthday Show"
   },
   {
    "start": "2027-02-27T19:00:00-06:00",
