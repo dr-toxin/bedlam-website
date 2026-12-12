@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T00:18:12-06:00",
+ "updated": "2026-12-11T23:20:59-06:00",
  "timezone": "America/Chicago",
  "shows": [
   {
@@ -56,6 +56,17 @@
    "lineup": "Full band",
    "url": "",
    "title": "Bedlam at Bench Racers"
+  },
+  {
+   "start": "2027-04-10T13:00:00-05:00",
+   "allDay": false,
+   "venue": "Montelle Winery",
+   "city": "Augusta, MO",
+   "address": "201 Montelle Dr, Augusta, MO 63332",
+   "website": "",
+   "lineup": "Full band",
+   "url": "",
+   "title": "Bedlam at Montelle winery"
   }
  ]
 }
