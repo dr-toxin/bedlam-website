@@ -1,7 +1,29 @@
 {
- "updated": "2026-12-26T03:30:24-06:00",
+ "updated": "2026-12-28T14:39:00-06:00",
  "timezone": "America/Chicago",
  "shows": [
+  {
+   "start": "2027-01-15T18:00:00-06:00",
+   "allDay": false,
+   "venue": "Barrel House (Duo)",
+   "city": "St. Louis, MO",
+   "address": "",
+   "website": "",
+   "lineup": "Full band",
+   "url": "",
+   "title": "Bedlam at Barrel House (Duo)"
+  },
+  {
+   "start": "2027-01-16T20:00:00-06:00",
+   "allDay": false,
+   "venue": "Club Atmos (Duo)",
+   "city": "Kirkwood, MO",
+   "address": "",
+   "website": "",
+   "lineup": "Full band",
+   "url": "",
+   "title": "Bedlam at Club Atmos (Duo)"
+  },
   {
    "start": "2027-02-05T19:00:00-06:00",
    "allDay": false,
@@ -45,6 +67,17 @@
    "lineup": "Duo",
    "url": "",
    "title": "Bedlam duo Frienship Brewing Co."
+  },
+  {
+   "start": "2027-03-06T18:00:00-06:00",
+   "allDay": false,
+   "venue": "Barrel House (Duo)",
+   "city": "St. Louis, MO",
+   "address": "",
+   "website": "",
+   "lineup": "Full band",
+   "url": "",
+   "title": "Bedlam at Barrel House (Duo)"
   },
   {
    "start": "2027-04-03T15:00:00-05:00",
